@@ -28,7 +28,7 @@
 
 ## Subjunctive
 * **condI**: conditional I
-  * I would work, (that) you be (active) / it can be sold (passive) **_does the tool recognize subjunctives without modals?_**
+  * I would work, (that) you be (active) / it can be sold (passive)
 * **condIProg**: conditional I progressive
   * I would be working (active)
 * **condII**: conditional II
