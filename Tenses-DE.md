@@ -37,4 +37,4 @@
 ## Modal verbs
 
 ## Useful references
-* [Overview of German tenses (in German)](http://deutschdrang.com/dir/wp-content/uploads/2013/02/tenses.jpg)# **TMV values for German**
+* [Overview of German tenses (in German)](http://deutschdrang.com/dir/wp-content/uploads/2013/02/tenses.jpg)# 
