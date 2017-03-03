@@ -11,7 +11,7 @@
   * ich hatte gearbeitet (active) / es war verkauft worden (passive)
 * **futureI**: Futur I
   * ich werde arbeiten (active) / es wird verkauft werden (passive)
-* **futureII**: future II, future perfect
+* **futureII**: Futur II
   * ich werde gearbeitet haben (active) / es wird verkauft worden sein (passive)
 
 ## Subjunctive
