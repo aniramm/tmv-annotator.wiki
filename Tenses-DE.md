@@ -2,7 +2,7 @@
 
 ## Indicative mood
 * **present**: Präsens
-  * sie arbeitet (active) / es ist verkauft (passive)
+  * sie arbeitet (active) / es wird verkauft (passive)
 * **perfect**: Perfekt
   * ich habe gearbeitet (active) / es ist verkauft worden (passive)
 * **imperfect**: Präteritum
