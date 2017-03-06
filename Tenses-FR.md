@@ -2,33 +2,35 @@
 
 ## Indicative mood
 
-* present: _présent_
+* **present:** _présent_
      * elle travaille (active) / cela est vendu (passive)
-* presPerf: _passé récent_
+* **presPerf:** _passé récent_
      * elle vient de travailler (active) / cela vient d'être vendu (passive)
-* perfect: _passé composé_
+* **perfect:** _passé composé_
      * elle a travaillé (active) / cela a été vendu (passive)
-* imperfect: _imparfait_
+* **imperfect:** _imparfait_
      * elle travaillait (active) / cela était vendu (passive) 
-* pastSimp: _passé simple_
+* **pastSimp:** _passé simple_
      * elle travailla (active) / cela fut vendu (passive)
-* pastPerf: _passé antérieur_
+* **pastPerf:** _passé antérieur_
      * elle eut travaillé (active) / cela eut été vendu (passive)
-* pluperfect: _plus-que-parfait_ 
+* **pluperfect:** _plus-que-parfait_ 
      * elle avait travaillé (active) / cela avait été vendu (passive)
-* futureI: _futur simple_ 
+* **futureI:** _futur simple_ 
      * elle travaillera (active) / cela sera vendu (passive)
-* futureII: _futur antérieur_
+* **futureII:** _futur antérieur_
      * elle aura travaillé (active) / cela sera été vendu (passive)
-* futureProc: _futur proche_
+* **futureProc:** _futur proche_
      * elle va travailler (active) / cela va être vendu (passive) 
 
 ## Subjunctive mood
 
-* present: _présent_
-* past: _passé_
-* imperfect: _imparfait_
-
+* **present:** _présent_
+     * elle travaille (active) / cela soit vendu (passive)
+* **past:** _passé_
+     * elle ait travaillé (active) / cela ait été vendu (passive) 
+* **imperfect:** _imparfait_
+     * elle travaillât (active) / cela fût vendu (passive)
 
 ## About the French tenses
 
