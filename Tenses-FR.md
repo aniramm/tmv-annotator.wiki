@@ -9,19 +9,19 @@
 * perfect: _passé composé_
      * elle a travaillé (active) / cela a été vendu (passive)
 * imperfect: _imparfait_
-     * elle travaillait (active)
+     * elle travaillait (active) / cela était vendu (passive) 
 * pastSimp: _passé simple_
-     * elle travailla (active)
+     * elle travailla (active) / cela fut vendu (passive)
 * pastPerf: _passé antérieur_
-     * elle eut travaillé (active)
-* pluperfect: _plus-que-parfait_ (active)
-     * elle avait travaillé
-* futureI: _futur simple_ (active)
-     * elle travaillera (active)
+     * elle eut travaillé (active) / cela eut été vendu (passive)
+* pluperfect: _plus-que-parfait_ 
+     * elle avait travaillé (active) / cela avait été vendu (passive)
+* futureI: _futur simple_ 
+     * elle travaillera (active) / cela sera vendu (passive)
 * futureII: _futur antérieur_
-     * elle aura travaillé (active)
+     * elle aura travaillé (active) / cela sera été vendu (passive)
 * futureProc: _futur proche_
-     * elle va travailler (active)
+     * elle va travailler (active) / cela va être vendu (passive) 
 
 ## Subjunctive mood
 
