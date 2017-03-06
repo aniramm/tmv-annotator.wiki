@@ -34,5 +34,5 @@
 
 ## About the French tenses
 
-The French tenses have been labeled according to their English counterparts. We have illustrated the active voice with the verb _travailler_ ('to work'), and the passive voice with the verb _vendre_ ('to sell'). The plus-que-parfait tense in the subjunctive mood has not yet been implemented. 
+The French tenses have been labeled according to their English counterparts. The active voice is illustrated with the verb _travailler_ ('to work'), and the passive voice with the verb _vendre_ ('to sell'). The plus-que-parfait tense in the subjunctive mood has not yet been implemented. 
 
